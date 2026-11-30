@@ -1,12 +1,13 @@
 /* Profile photo on the Home page */
 .profile-photo {
+  background-color: #fff;
   border-radius: 50%;
   width: 160px;
   height: 160px;
   object-fit: cover;
   display: block;
   margin: 0 auto 0.75rem auto;
-}
+} 
 
 /* Hero section on the Home page */
 .hero {

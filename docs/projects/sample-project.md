@@ -10,7 +10,7 @@ CHECKLIST FOR THIS PAGE (copy this file for each new project):
 - [ ] Add a nav entry in mkdocs.yml
 -->
 
-# [YOUR PROJECT TITLE]
+# HERO: Tree Health and Residnet Perspectives of the Greening the Gateway Cities Program in Holyoke and Chelsea, MA
 
 ![Project overview image](../assets/images/placeholder-project.png)
 
