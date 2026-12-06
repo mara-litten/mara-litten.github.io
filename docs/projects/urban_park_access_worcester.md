@@ -14,12 +14,11 @@ CHECKLIST FOR THIS PAGE (copy this file for each new project):
 
 ![Project overview image](../assets/images/poster_image.jpg)
 
+**Study Area:** Worcester, MA
+
 ## Overview
 
 This work was started over the summer of 2025 and completed during the 2025-26 academic year for my undergraduate honors thesis. This project develops an understanding of accessibility to urban green space (UGS) in the city of Worcester. This was done by creating an in-depth map of open spaces and entrances to these areas. The UGS data was used in ArcGIS Pro to run an origin destination cost matrix analysis for walking. For the analysis intersections of streets are used as starting points and access is summarized by a tessellation of hexagons, where each hexagon has an area of 0.02 miles. The maps created show the level of access by hexagon for general UGS access and considering different amenities. This approach offers a complex understanding of access to greenspace across the city and the availability of different UGS amenities for residents of different areas. 
-
-**Study Area:** Worcester, MA
-**Duration:** summer 2025 to spring 2026  
 
 ## Links
 
