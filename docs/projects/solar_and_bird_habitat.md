@@ -16,4 +16,5 @@ This project was part of the Introduction to Remote Sensing course at Clark Univ
 ## Project Outputs 
 
 [View Paper](../assets/project_elements/RS_Project_FinalReport_MaraLitten.pdf){ .md-button }
-
+[View Forest Loss Code (GEE)](https://code.earthengine.google.com/f9a2145dd1c2018293c5c74657596948){ .md-button }
+[View Random Forest Solar Classification Code (GEE)](https://code.earthengine.google.com/d191b836e18cf24c8a8b5916bf8107bc){ .md-button }

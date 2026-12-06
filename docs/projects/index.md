@@ -25,6 +25,14 @@ CHECKLIST FOR THIS PAGE:
 </div>
 
 <div class="project-card" markdown>
+![](../assets/images/atlanta_project_map.svg)
+
+**[Examining Public Transportation Access to Libraries in Atlanta, Georgia using Network Analysis](atlanta_library_access.md)**
+
+[View Project →](atlanta_library_access){ .md-button }
+</div>
+
+<div class="project-card" markdown>
 ![](../assets/images/holyoke_map_image.png)
 
 **[Holyoke Cooling Capacity](holyoke_cooling_capacity.md)**
