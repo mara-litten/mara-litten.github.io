@@ -15,18 +15,15 @@ CHECKLIST FOR THIS PAGE:
 
 # Contact
 
-I am open to work opportunities, collaborations, and project discussions.
-Feel free to reach out through any of the channels below.
-
 ---
 
 | | |
 |---|---|
-| :material-email: **Email** | [your-email@example.com](mailto:[YOUR-EMAIL-ADDRESS]) |
-| :fontawesome-brands-github: **GitHub** | [github.com/[YOUR-GITHUB-USERNAME]](https://github.com/[YOUR-GITHUB-USERNAME]) |
-| :fontawesome-brands-linkedin: **LinkedIn** | [linkedin.com/in/[YOUR-LINKEDIN-USERNAME]](https://linkedin.com/in/[YOUR-LINKEDIN-USERNAME]) |
-| :material-school: **ResearchGate** | [researchgate.net/profile/[YOUR-PROFILE]](https://www.researchgate.net/profile/[YOUR-PROFILE]) |
+| :material-email: **Email** | [mara.litten@gmail.com](mailto:[mara.litten@gmail.com]) |
+| :material-school: **University Email** | [mlitten@clarku.edu](mailto:[mlitten@clarku.edu]) |
+| :fontawesome-brands-github: **GitHub** | [https://github.com/mara-litten](https://github.com/mara-litten) |
+| :fontawesome-brands-linkedin: **LinkedIn** | [https://www.linkedin.com/in/mara-litten-479308431/](https://www.linkedin.com/in/mara-litten-479308431/) |
 
 ---
 
-[Download CV :material-download:](assets/[YOUR-NAME]-CV.pdf){ .md-button .md-button--primary }
+[Download Resume :material-download:](assets/MLitten_Resume.pdf){ .md-button .md-button--primary }
