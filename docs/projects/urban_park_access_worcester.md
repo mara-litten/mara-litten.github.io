@@ -16,19 +16,14 @@ CHECKLIST FOR THIS PAGE (copy this file for each new project):
 
 ## Overview
 
-This study develops a better understanding of the accessibility to UGS in the city of Worcester,
-by creating an in-depth map of open spaces and the entrances to these spaces which are used 
-in an origin destination cost matrix calculation in ArcGIS Pro. The study uses walking distance 
-to determine the level of access to urban green space (UGS) and the different amenities 
-they provide across the city. To develop a comprehensive understanding of accessibility to 
-greenspace this study uses intersections of streets as starting points and summarizes access 
-using hexagons with an area of 0.02. This approach offers a complex understanding of access 
-to greenspace across the city and the availability of different UGS amenities for residents of 
-different districts.
+This work was started over the summer of 2025 and completed during the 2025-26 academic year for my undergraduate honors thesis. This project develops an understanding of accessibility to urban green space (UGS) in the city of Worcester. This was done by creating an in-depth map of open spaces and entrances to these areas. The UGS data was used in ArcGIS Pro to run an origin destination cost matrix analysis for walking. For the analysis intersections of streets are used as starting points and access is summarized by a tessellation of hexagons, where each hexagon has an area of 0.02 miles. The maps created show the level of access by hexagon for general UGS access and considering different amenities. This approach offers a complex understanding of access to greenspace across the city and the availability of different UGS amenities for residents of different areas. 
 
 **Study Area:** Worcester, MA
+**Duration:** summer 2025 to spring 2026  
 
 ## Links
 
-[View Presentation](../assets/images/Thesis_Defense_Pres_MLitten.pdf){ .md-button }
+[View Presentation](../assets/project_elements/Thesis_Defense_Pres_MLitten.pdf){ .md-button }
+[View Poster](../assets/project_elements/ClarkFest_Poster_MLitten.pdf){ .md-button }
+[View Thesis](../assets/project_elements/MLitten_Thesis_May2026%20(1).pdf){ .md-button }
 
