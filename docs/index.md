@@ -49,7 +49,7 @@ looking for a GIS position after my graduation in spring/summer 2027.
 ---
 
 [View My Projects :material-arrow-right:](projects/index.md){ .md-button .md-button--primary }
-[Download CV :material-download:](assets/maralitten-CV.pdf){ .md-button }
+[Download Resume :material-download:](assets/MLitten_Resume.pdf){ .md-button }
 
 ---
 
