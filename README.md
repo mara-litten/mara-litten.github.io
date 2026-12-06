@@ -1,6 +1,6 @@
 # Geospatial Portfolio Template
 
-This is repository for my GIS portfolio. The portfolio is hosted on [Github](https://github.com/mara-litten/mara-litten.github.io). 
+This is a repository for my GIS portfolio. The portfolio is hosted on [Github](https://github.com/mara-litten/mara-litten.github.io). 
 
 The tools used for this include: 
 * [MkDocs](https://www.mkdocs.org/)
