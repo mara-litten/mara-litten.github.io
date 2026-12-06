@@ -1,7 +1,7 @@
 ---
 hide:
   - toc
-  - navigation
+  - navigation 
 ---
 <!--
 CHECKLIST FOR THIS PAGE:
@@ -19,8 +19,16 @@ CHECKLIST FOR THIS PAGE:
 <div class="project-card" markdown>
 ![](../assets/images/poster_image.jpg)
 
-**[Mapping Greenspace Accessiblity and the Distribution of Amenities in Worcester, MA ](urban_park_access_worcester.md)**
+**[Mapping Greenspace Accessiblity and the Distribution of Amenities in Worcester, MA](urban_park_access_worcester.md)**
 
 [View Project →](urban_park_access_worcester.md){ .md-button }
+</div>
+
+<div class="project-card" markdown>
+![](../assets/images/HERO_SLIDES_2024.svg)
+
+**[Human Environment-Regional Observatory (HERO): Assessment of Tree Health and Resident Perspectives in Holyoke and Chelsea](hero.md)**
+
+[View Project →](hero.md){ .md-button }
 </div>
 
