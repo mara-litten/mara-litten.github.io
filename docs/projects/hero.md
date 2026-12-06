@@ -1,18 +1,7 @@
-<!--
-CHECKLIST FOR THIS PAGE (copy this file for each new project):
-- [ ] Replace [YOUR PROJECT TITLE] with your project title
-- [ ] Replace the hero image with your own (add to docs/assets/images/)
-- [ ] Update the Overview section
-- [ ] Update the Methods & Tools section
-- [ ] Update the Key Findings section
-- [ ] Update the Links section
-- [ ] Add a card for this project on docs/projects/index.md
-- [ ] Add a nav entry in mkdocs.yml
--->
 
 # Human Environment-Regional Observatory (HERO): Assessment of Tree Health and Resident Perspectives in Holyoke and Chelsea
 
-![Project overview image](../assets/images/HERO_SLIDES_2024.svg)
+![Project overview image](../assets/images/hero_image.svg)
 
 **Study Area:** Holyoke and Chelsea, MA
 

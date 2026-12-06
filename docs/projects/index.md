@@ -25,10 +25,19 @@ CHECKLIST FOR THIS PAGE:
 </div>
 
 <div class="project-card" markdown>
-![](../assets/images/HERO_SLIDES_2024.svg)
+![](../assets/images/holyoke_map_image.png)
+
+**[Holyoke Cooling Capacity](holyoke_cooling_capacity.md)**
+
+[View Project →](hero.md){ .md-button }
+</div>
+
+<div class="project-card" markdown>
+![](../assets/images/hero_image.svg)
 
 **[Human Environment-Regional Observatory (HERO): Assessment of Tree Health and Resident Perspectives in Holyoke and Chelsea](hero.md)**
 
 [View Project →](hero.md){ .md-button }
 </div>
+
 
