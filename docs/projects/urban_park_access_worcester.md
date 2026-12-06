@@ -1,3 +1,7 @@
+---
+hide:
+  - toc
+---
 
 # Mapping Greenspace Accessiblity and the Distribution of Amenities in Worcester, MA
 
@@ -11,7 +15,7 @@ This work was started over the summer of 2025 and completed during the 2025-26 a
 
 ## Project Outputs 
 
-[View Presentation](../assets/project_elements/Thesis_Defense_Pres_MLitten.pdf){ .md-button }
-[View Poster](../assets/project_elements/ClarkFest_Poster_MLitten.pdf){ .md-button }
+[View Presentation](/mara-litten.github.io/docs/assets/project_elements/Thesis_Defense_Pres_MLitten.pdf){ .md-button }
+[View Poster](//assets/project_elements/ClarkFest_Poster_MLitten.pdf){ .md-button }
 [View Thesis](../assets/project_elements/MLitten_Thesis_May2026%20(1).pdf){ .md-button }
 

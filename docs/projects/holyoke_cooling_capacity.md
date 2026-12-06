@@ -1,7 +1,11 @@
+---
+hide:
+  - toc
+---
 
 # Holyoke Cooling Capacity 
 
-![Project overview image](../assets//images/holyoke_map_image.png)
+![Project overview image](../assets/images/holyoke_map_image.png)
 
 **Study Area:** Holyoke, MA
 

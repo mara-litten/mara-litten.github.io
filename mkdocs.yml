@@ -81,6 +81,7 @@ nav:
     - "All Projects": projects/index.md
     - "Mapping Greenspace Accessiblity and the Distribution of Amenities in Worcester, MA": projects/urban_park_access_worcester.md
     - "Holyoke Cooling Capacity": projects/holyoke_cooling_capacity.md
+    - "Relationship Between Development of Ground Mounted Solar and Bird Habitats in Massachusetts": projects/solar_and_bird_habitat.md
     - "Human Environment-Regional Observatory (HERO)": projects/hero.md
     # HOW TO ADD A NEW PROJECT:
     # 1. Copy docs/projects/sample-project.md to docs/projects/your-project-name.md

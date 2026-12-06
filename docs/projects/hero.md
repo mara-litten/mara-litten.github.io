@@ -1,3 +1,7 @@
+---
+hide:
+  - toc
+---
 
 # Human Environment-Regional Observatory (HERO): Assessment of Tree Health and Resident Perspectives in Holyoke and Chelsea
 

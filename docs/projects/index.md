@@ -29,7 +29,15 @@ CHECKLIST FOR THIS PAGE:
 
 **[Holyoke Cooling Capacity](holyoke_cooling_capacity.md)**
 
-[View Project →](hero.md){ .md-button }
+[View Project →](holyoke_cooling_capacity.md){ .md-button }
+</div>
+
+<div class="project-card" markdown>
+![](../assets/images/solar_bird_habitat.svg)
+
+**[Relationship Between Development of Ground Mounted Solar and Bird Habitats in Massachusetts](solar_and_bird_habitat.md)**
+
+[View Project →](solar_and_bird_habitat.md){ .md-button }
 </div>
 
 <div class="project-card" markdown>
